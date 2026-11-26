@@ -46,7 +46,7 @@ upload_df_to_github(df, repo_name, "data/fangraphs/fgb26.csv", "Daily update: hi
 
 # 2. Get Projections and upload into GitHub #NOTE added 'r' to projections for in-season ROS. Remove 'r' for preseason proj.
 # For example 'steamerr' is 'steamer', 'ratcdc' should be 'atc', etc.
-projList = ['steamerr','rfangraphsdc','rthebat','rthebatx','roopsydc','ratcdc']
+projList = ['steamer','oopsy'] #,'fangraphsdc','thebat','thebatx','oopsy','atc']
 
 #PROJECTIONS
 for i in projList:
@@ -59,7 +59,7 @@ for i in projList:
   df = pd.DataFrame(data)
   df.to_csv(i+'_pitchers.csv', index=False)
   upload_df_to_github(df, repo_name, "data/"+i+"_pitchers.csv", "Daily update: pitchers", github_token)
-
+''' COMMENT OUT FOR OFFSEASON
 #SCHEDULE
 data = requests.get("https://www.fangraphs.com/api/roster-resource/schedule-grid/data").json()
 df = pd.DataFrame(data)
@@ -119,3 +119,4 @@ for i in range(1,31):
     rr = pd.concat([rr,data])
     
 upload_df_to_github(rr, repo_name, "data/fangraphs/rr.csv", "Daily update: pitchers", github_token)
+'''
