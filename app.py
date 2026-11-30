@@ -363,11 +363,11 @@ with left_col:
     with col_a:
         use_steamer = st.checkbox("Steamer", value=False)
         use_fgdc = st.checkbox("FanGraphs Depth Charts", value=False)
-        use_thebat = st.checkbox("The Bat", value=False)
+        #use_thebat = st.checkbox("The Bat", value=False)
     with col_b:
-        use_thebatx = st.checkbox("The Bat X", value=False)
+        #use_thebatx = st.checkbox("The Bat X", value=False)
         use_oopsy = st.checkbox("OOPSY", value=False)
-        use_atc = st.checkbox("ATC", value=False)
+        #use_atc = st.checkbox("ATC", value=False)
 
     selected_systems = []
     if use_steamer: selected_systems.append("steamer")
