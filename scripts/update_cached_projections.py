@@ -46,7 +46,7 @@ upload_df_to_github(df, repo_name, "data/fangraphs/fgb26.csv", "Daily update: hi
 
 # 2. Get Projections and upload into GitHub #NOTE added 'r' to projections for in-season ROS. Remove 'r' for preseason proj.
 # For example 'steamerr' is 'steamer', 'ratcdc' should be 'atc', etc.
-projList = ['steamer','oopsy'] #,'fangraphsdc','thebat','thebatx','oopsy','atc']
+projList = ['steamer','oopsy','fangraphsdc'] #,'thebat','thebatx','atc']
 
 #PROJECTIONS
 for i in projList:
