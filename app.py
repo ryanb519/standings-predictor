@@ -79,6 +79,8 @@ def calculate_standings(picks_df, projections, starters):
       return "De La Cruz, Elly"
     elif name == "Josue De Paula":
       return "De Paula, Josue"
+    elif name == "Leodalis De Vries":
+      return "De Vries, Leodalis"
 
     parts = name.strip().split()
 
